@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #4a6fa5;
+    background-color: #f4f7f9;
+    text-align: center;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('floral-bg.png');
+    background-size: cover;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+}
+
+.initials {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5rem;
+    border: 2px solid #4a6fa5;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mempelai, .acara {
+    padding: 50px 20px;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.time-box {
+    background: #4a6fa5;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 60px;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}

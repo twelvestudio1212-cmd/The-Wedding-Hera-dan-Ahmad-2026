@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Hera & Ahmad</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="wedding-music" loop>
+        <source src="musik-wedding.mp3" type="audio/mpeg">
+    </audio>
+
+    <section class="hero">
+        <div class="floral-frame">
+            <div class="initials">H & A</div>
+            <h1>Hera & Ahmad</h1>
+            <p class="date">01 April 2026</p>
+            <button onclick="playMusic()">Buka Undangan</button>
+        </div>
+    </section>
+
+    <section class="mempelai">
+        <div class="profile">
+            <h2>Herawati, S.Pd</h2>
+            <p>Putri ke-1 dari Bapak Ujang Didin & Ibu Isar</p>
+        </div>
+        <div class="divider">&</div>
+        <div class="profile">
+            <h2>Ahmad Hidayat, S.Pd</h2>
+            <p>Putra ke-1 dari Alm. Bapak Numan & Alm. Ibu Halimah</p>
+        </div>
+    </section>
+
+    <section class="acara">
+        <h3>Save The Date</h3>
+        <div id="countdown">
+            <div class="time-box"><span id="days">00</span><p>Hari</p></div>
+            <div class="time-box"><span id="hours">00</span><p>Jam</p></div>
+            <div class="time-box"><span id="mins">00</span><p>Menit</p></div>
+            <div class="time-box"><span id="secs">00</span><p>Detik</p></div>
+        </div>
+        
+        <div class="detail-acara">
+            <div class="card">
+                <h4>Akad Nikah</h4>
+                <p>Rabu, 01 April 2026</p>
+                <p>09.00 WIB - Selesai</p>
+            </div>
+            <div class="card">
+                <h4>Resepsi</h4>
+                <p>Rabu, 01 April 2026</p>
+                <p>10.00 WIB - Selesai</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
